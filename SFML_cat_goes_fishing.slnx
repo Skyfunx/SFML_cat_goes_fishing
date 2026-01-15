@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SFML_cat_goes_fishing/SFML_cat_goes_fishing.vcxproj" />
+</Solution>
