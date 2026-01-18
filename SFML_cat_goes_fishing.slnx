@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="SFML_cat_goes_fishing/SFML_cat_goes_fishing.vcxproj" />
+  <Project Path="SFML_cat_goes_fishing/SFML_cat_goes_fishing.vcxproj" Id="d4079c96-c9a3-4cd7-a65b-aba7338933ea" />
 </Solution>
